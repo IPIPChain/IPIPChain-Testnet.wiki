@@ -5,3 +5,5 @@
 
 
 [IPIPChain接入指南](https://github.com/IPIPChain/IPIPChain-Testnet)
+
+[社区治理](https://github.com/IPIPChain/IPIPChain-Testnet/wiki/%E7%A4%BE%E5%8C%BA%E6%B2%BB%E7%90%86)
