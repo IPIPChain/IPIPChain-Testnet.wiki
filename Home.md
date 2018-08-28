@@ -4,4 +4,4 @@
 
 
 
-接入指南
+[IPIPChain-Testnet接入指南](https://github.com/IPIPChain/IPIPChain-Testnet)
